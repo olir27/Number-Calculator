@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        div{
+            text-align: center;
+            margin-top: 10px ;
+            padding: 50px;
+        }
+        #ename{
+            /* margin-right: 40px; */
+            width: 300px;
+            height: 30px;
+            text-align: 50%;
+        }
+        #namee{
+            /* margin-left: 40px; */
+            width: 300px;
+            height: 30px;
+            text-align: 50%;
+        }
+
+        ::placeholder{
+            padding: 30px;
+            padding-top: 30px;
+            padding-bottom: 30px;
+            font-size: 20px;
+        }
+        .btn{
+            margin-top: 30px;
+            margin-left: 30px;
+            margin-right: 30px;
+            padding: 40px;
+        }
+        .btn1{
+            margin-right: 60px;
+            height: 30px;
+            width: 90px;
+        }
+        .btn2{
+            margin-right: 60px;
+            height: 30px;
+            width: 90px;
+
+        }
+        .btn3{
+            margin-right: 60px;
+            height: 30px;
+            width: 90px;
+        }
+        .btn4{
+            margin-right: 60px;
+            height: 30px;
+            width: 90px;
+        }
+        #result{
+            text-align: center;
+        }
+
+        body{
+            background-color: burlywood;
+        }
+
+        #result{
+            font-size: 30px;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <h1>Numbers Calculator</h1>
+    <div>
+    <input type="text" placeholder="Enter your number" id="ename">
+    </div>
+    <div>
+    <input type = "number" placeholder="Enter your number" id="namee">
+    </div>
+<div class="btn">
+    <button class="btn1" onclick="main(addition)" >Add</button>
+    <button class="btn3" onclick="main(subraction)">Sub</button>
+    <button class="btn2" onclick="main(Multiplication)">Multi</button>
+    <button class="btn4" onclick="main(Division)">Division</button>
+</div>
+<p id="result">check Result</p>
+<script src="./index.js"></script>
+    
+</body>
+</html>
+
